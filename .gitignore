@@ -11,3 +11,4 @@ build
 build-es
 .idea
 *test-results.xml
+config.bat
